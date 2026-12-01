@@ -8,7 +8,7 @@
     "lint:eslint": "eslint .",
     "lint:prettier": "prettier --check .",
     "lint:ts": "tsc --noEmit",
-    "run": "tsx src/1/1.ts"
+    "run": "tsx src/1/2.ts"
   },
   "author": "Sondre Søberg",
   "license": "MIT",
